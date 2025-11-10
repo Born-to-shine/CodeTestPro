@@ -1,0 +1,21 @@
+backend start - uvicorn main:app --reload --port 8000
+
+uvicorn main:app --reload --lifespan off
+
+frontend start - npm run dev
+
+
+To do:
+1. Fetch local branches for source code - done
+2. Fetch difference in code - done
+3. Fetch parent calls and it's code- done
+4. Fetch child calls and it's code- done
+5. Fetch test selected with similarity score and it's code- done
+6. Create another tab for NL input- done
+7. Fetch results for NL input- done
+
+
+Free? Then do:
+1. Fix for lighter theme - done
+2. Fix UI coloring - done
+3. Fix loading

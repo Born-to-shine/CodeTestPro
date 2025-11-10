@@ -1,0 +1,15 @@
+/* styles/themes.css */
+:root {
+  --bg-color: '#f7ffff';
+  --text-color: black;
+}
+
+[data-theme='dark'] {
+  --bg-color: black;
+  --text-color: white;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}

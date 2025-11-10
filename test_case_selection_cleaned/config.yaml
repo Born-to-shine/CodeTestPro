@@ -1,0 +1,103 @@
+base_folder: "E:\\M.Tech\\Dissertation\\Project\\Codebase\\cpython"
+
+main_folder:
+  c_code: "E:\\M.Tech\\Dissertation\\Project\\Codebase\\cpython\\Python\\"
+  python_test: "E:\\M.Tech\\Dissertation\\Project\\Codebase\\cpython\\Lib\\test\\"
+
+preprocessed: 
+  c_code: "preprocessed\\c_code_function.json"
+  python_test: "preprocessed\\python_test_function.json"
+
+combined: 
+  c_code: "preprocessed\\c_code_final_combined.json"
+  python_test: "preprocessed\\python_final_combined.json"
+
+testCasesNew:
+  test_c_code_io: "testCasesNew\\final_c_code_io.json"
+  test_c_code_preprocessed: "testCasesNew\\final_c_code_preprocessed"
+  test_c_code_final_combined: "testCasesNew\\final_c_code_final_combined.json"
+  nl_query_io: "testCasesNew\\final_nl_query_io.json"
+
+models:
+  codebert:
+    embeddings:
+      python_embeddings: "models\\codebert\\python_embeddings.json" 
+      c_code_embeddings: "models\\codebert\\c_code_embeddings.json" 
+      test_c_code_embeddings: "models\\codebert\\test_c_code_embeddings.json" 
+      test_nl_embeddings: "models\\codebert\\test_nl_embeddings.json" 
+    similaritySearch:
+      c_output: "models\\codebert\\c_output_top_50.json" 
+      nl_output: "models\\codebert\\nl_output_top_50.json" 
+    results:
+      c_results: "models\\codebert\\c_metrics.xlsx" 
+      nl_results: "models\\codebert\\nl_metrics.xlsx" 
+
+  graphcodebert:
+    embeddings:
+      python_embeddings: "models\\graphcodebert\\python_embeddings.json" 
+      c_code_embeddings: "models\\graphcodebert\\c_code_embeddings.json" 
+      test_c_code_embeddings: "models\\graphcodebert\\test_c_code_embeddings.json" 
+      test_nl_embeddings: "models\\graphcodebert\\test_nl_embeddings.json" 
+    similaritySearch:
+      c_output: "models\\graphcodebert\\c_output_top_50.json" 
+      nl_output: "models\\graphcodebert\\nl_output_top_50.json" 
+    results:
+      c_results: "models\\graphcodebert\\c_metrics.xlsx" 
+      nl_results: "models\\graphcodebert\\nl_metrics.xlsx" 
+
+  qodo:
+    embeddings:
+      python_embeddings: "models\\qodo\\python_embeddings.json"
+      c_code_embeddings: "models\\qodo\\c_code_embeddings.json"
+      test_c_code_embeddings: "models\\qodo\\test_c_code_embeddings.json" 
+      test_nl_embeddings: "models\\qodo\\test_nl_embeddings.json" 
+    similaritySearch:
+      c_output: "models\\qodo\\c_output_top_50.json" 
+      nl_output: "models\\qodo\\nl_output_top_50.json" 
+    results:
+      c_results: "models\\qodo\\c_metrics.xlsx" 
+      nl_results: "models\\qodo\\nl_metrics.xlsx" 
+
+  unixcoder:
+    embeddings:
+      python_embeddings: "models\\unixcoder\\python_embeddings.json" 
+      c_code_embeddings: "models\\unixcoder\\c_code_embeddings.json" 
+      test_c_code_embeddings: "models\\unixcoder\\test_c_code_embeddings.json"  
+      test_nl_embeddings: "models\\unixcoder\\test_nl_embeddings.json"  
+    similaritySearch:
+      c_output: "models\\unixcoder\\c_output_top_50.json" 
+      nl_output: "models\\unixcoder\\nl_output_top_50.json" 
+      nl_output_above_threshold: "models\\unixcoder\\nl_output.json" 
+    results:
+      c_results: "models\\unixcoder\\c_metrics.xlsx" 
+      nl_results: "models\\unixcoder\\nl_metrics.xlsx" 
+      nl_results_above_threshold: "models\\unixcoder\\nl_metrics_above_threshold.xlsx"  
+      threshold: "models\\unixcoder\\" 
+      tSNE: "models\\unixcoder\\" 
+      UMAP: "models\\unixcoder\\" 
+
+  unixcoder-finetuned:
+    embeddings:
+      python_embeddings: "models\\unixcoder-finetuned\\python_embeddings.json"
+      c_code_embeddings: "models\\unixcoder-finetuned\\c_code_embeddings.json"
+      test_c_code_embeddings: "models\\unixcoder-finetuned\\test_c_code_embeddings.json"
+      test_nl_embeddings: "models\\unixcoder-finetuned\\test_nl_embeddings.json" 
+    similaritySearch:
+      c_output: "models\\unixcoder-finetuned\\c_output_top_50.json"
+      nl_output: "models\\unixcoder-finetuned\\nl_output_top_50.json" 
+    results:
+      c_results: "models\\unixcoder-finetuned\\c_metrics.xlsx" 
+      nl_results: "models\\unixcoder-finetuned\\nl_metrics.xlsx" 
+
+  unixcoder-finetuned-reranker:
+    embeddings: 
+      python_embeddings: "models\\unixcoder-finetuned\\python_embeddings.json" 
+      c_code_embeddings: "models\\unixcoder-finetuned\\c_code_embeddings.json" 
+      test_c_code_embeddings: "models\\unixcoder-finetuned\\test_c_code_embeddings.json" 
+    similaritySearch:
+      c_output: "models\\unixcoder-finetuned-reranker\\c_output.json" 
+    results:
+      c_results: "models\\unixcoder-finetuned-reranker\\c_metrics_all.xlsx"  
+      threshold: "models\\unixcoder-finetuned-reranker\\" 
+      tSNE: "models\\unixcoder-finetuned-reranker\\"  
+      UMAP: "models\\unixcoder-finetuned-reranker\\" 

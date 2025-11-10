@@ -1,0 +1,25 @@
+const user = useSelector(state => state.global.user);
+const dispatch = useDispatch();
+dispatch(setUser("Sanjana"));
+
+
+:root {
+  --bg-color: white;
+  --text-color: black;
+  --button-bg: #007bff;
+  --button-text: white;
+}
+
+[data-theme='dark'] {
+  --bg-color: #121212;
+  --text-color: #f5f5f5;
+  --button-bg: #444;
+  --button-text: #fff;
+}
+
+
+button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+}
+
